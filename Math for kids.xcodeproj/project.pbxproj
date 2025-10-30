@@ -1,0 +1,568 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		849CF79A2EB313EF00A6FA36 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 849CF77B2EB313ED00A6FA36 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 849CF7822EB313ED00A6FA36;
+			remoteInfo = "Math for kids";
+		};
+		849CF7A42EB313EF00A6FA36 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 849CF77B2EB313ED00A6FA36 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 849CF7822EB313ED00A6FA36;
+			remoteInfo = "Math for kids";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		849CF7832EB313ED00A6FA36 /* Math for kids.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Math for kids.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		849CF7992EB313EF00A6FA36 /* Math for kidsTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Math for kidsTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		849CF7A32EB313EF00A6FA36 /* Math for kidsUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Math for kidsUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		849CF7AB2EB313EF00A6FA36 /* Exceptions for "Math for kids" folder in "Math for kids" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 849CF7822EB313ED00A6FA36 /* Math for kids */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		849CF7852EB313ED00A6FA36 /* Math for kids */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				849CF7AB2EB313EF00A6FA36 /* Exceptions for "Math for kids" folder in "Math for kids" target */,
+			);
+			path = "Math for kids";
+			sourceTree = "<group>";
+		};
+		849CF79C2EB313EF00A6FA36 /* Math for kidsTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Math for kidsTests";
+			sourceTree = "<group>";
+		};
+		849CF7A62EB313EF00A6FA36 /* Math for kidsUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Math for kidsUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		849CF7802EB313ED00A6FA36 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		849CF7962EB313EF00A6FA36 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		849CF7A02EB313EF00A6FA36 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		849CF77A2EB313ED00A6FA36 = {
+			isa = PBXGroup;
+			children = (
+				849CF7852EB313ED00A6FA36 /* Math for kids */,
+				849CF79C2EB313EF00A6FA36 /* Math for kidsTests */,
+				849CF7A62EB313EF00A6FA36 /* Math for kidsUITests */,
+				849CF7842EB313ED00A6FA36 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		849CF7842EB313ED00A6FA36 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				849CF7832EB313ED00A6FA36 /* Math for kids.app */,
+				849CF7992EB313EF00A6FA36 /* Math for kidsTests.xctest */,
+				849CF7A32EB313EF00A6FA36 /* Math for kidsUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		849CF7822EB313ED00A6FA36 /* Math for kids */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 849CF7AC2EB313EF00A6FA36 /* Build configuration list for PBXNativeTarget "Math for kids" */;
+			buildPhases = (
+				849CF77F2EB313ED00A6FA36 /* Sources */,
+				849CF7802EB313ED00A6FA36 /* Frameworks */,
+				849CF7812EB313ED00A6FA36 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				849CF7852EB313ED00A6FA36 /* Math for kids */,
+			);
+			name = "Math for kids";
+			packageProductDependencies = (
+			);
+			productName = "Math for kids";
+			productReference = 849CF7832EB313ED00A6FA36 /* Math for kids.app */;
+			productType = "com.apple.product-type.application";
+		};
+		849CF7982EB313EF00A6FA36 /* Math for kidsTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 849CF7B12EB313EF00A6FA36 /* Build configuration list for PBXNativeTarget "Math for kidsTests" */;
+			buildPhases = (
+				849CF7952EB313EF00A6FA36 /* Sources */,
+				849CF7962EB313EF00A6FA36 /* Frameworks */,
+				849CF7972EB313EF00A6FA36 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				849CF79B2EB313EF00A6FA36 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				849CF79C2EB313EF00A6FA36 /* Math for kidsTests */,
+			);
+			name = "Math for kidsTests";
+			packageProductDependencies = (
+			);
+			productName = "Math for kidsTests";
+			productReference = 849CF7992EB313EF00A6FA36 /* Math for kidsTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		849CF7A22EB313EF00A6FA36 /* Math for kidsUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 849CF7B42EB313EF00A6FA36 /* Build configuration list for PBXNativeTarget "Math for kidsUITests" */;
+			buildPhases = (
+				849CF79F2EB313EF00A6FA36 /* Sources */,
+				849CF7A02EB313EF00A6FA36 /* Frameworks */,
+				849CF7A12EB313EF00A6FA36 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				849CF7A52EB313EF00A6FA36 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				849CF7A62EB313EF00A6FA36 /* Math for kidsUITests */,
+			);
+			name = "Math for kidsUITests";
+			packageProductDependencies = (
+			);
+			productName = "Math for kidsUITests";
+			productReference = 849CF7A32EB313EF00A6FA36 /* Math for kidsUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		849CF77B2EB313ED00A6FA36 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					849CF7822EB313ED00A6FA36 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					849CF7982EB313EF00A6FA36 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 849CF7822EB313ED00A6FA36;
+					};
+					849CF7A22EB313EF00A6FA36 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 849CF7822EB313ED00A6FA36;
+					};
+				};
+			};
+			buildConfigurationList = 849CF77E2EB313ED00A6FA36 /* Build configuration list for PBXProject "Math for kids" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 849CF77A2EB313ED00A6FA36;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 849CF7842EB313ED00A6FA36 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				849CF7822EB313ED00A6FA36 /* Math for kids */,
+				849CF7982EB313EF00A6FA36 /* Math for kidsTests */,
+				849CF7A22EB313EF00A6FA36 /* Math for kidsUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		849CF7812EB313ED00A6FA36 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		849CF7972EB313EF00A6FA36 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		849CF7A12EB313EF00A6FA36 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		849CF77F2EB313ED00A6FA36 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		849CF7952EB313EF00A6FA36 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		849CF79F2EB313EF00A6FA36 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		849CF79B2EB313EF00A6FA36 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 849CF7822EB313ED00A6FA36 /* Math for kids */;
+			targetProxy = 849CF79A2EB313EF00A6FA36 /* PBXContainerItemProxy */;
+		};
+		849CF7A52EB313EF00A6FA36 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 849CF7822EB313ED00A6FA36 /* Math for kids */;
+			targetProxy = 849CF7A42EB313EF00A6FA36 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		849CF7AD2EB313EF00A6FA36 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Math for kids/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.diana.Math-for-kids";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		849CF7AE2EB313EF00A6FA36 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Math for kids/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.diana.Math-for-kids";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		849CF7AF2EB313EF00A6FA36 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		849CF7B02EB313EF00A6FA36 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		849CF7B22EB313EF00A6FA36 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.diana.Math-for-kidsTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Math for kids.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Math for kids";
+			};
+			name = Debug;
+		};
+		849CF7B32EB313EF00A6FA36 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.diana.Math-for-kidsTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Math for kids.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Math for kids";
+			};
+			name = Release;
+		};
+		849CF7B52EB313EF00A6FA36 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.diana.Math-for-kidsUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Math for kids";
+			};
+			name = Debug;
+		};
+		849CF7B62EB313EF00A6FA36 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.diana.Math-for-kidsUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Math for kids";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		849CF77E2EB313ED00A6FA36 /* Build configuration list for PBXProject "Math for kids" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				849CF7AF2EB313EF00A6FA36 /* Debug */,
+				849CF7B02EB313EF00A6FA36 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		849CF7AC2EB313EF00A6FA36 /* Build configuration list for PBXNativeTarget "Math for kids" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				849CF7AD2EB313EF00A6FA36 /* Debug */,
+				849CF7AE2EB313EF00A6FA36 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		849CF7B12EB313EF00A6FA36 /* Build configuration list for PBXNativeTarget "Math for kidsTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				849CF7B22EB313EF00A6FA36 /* Debug */,
+				849CF7B32EB313EF00A6FA36 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		849CF7B42EB313EF00A6FA36 /* Build configuration list for PBXNativeTarget "Math for kidsUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				849CF7B52EB313EF00A6FA36 /* Debug */,
+				849CF7B62EB313EF00A6FA36 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 849CF77B2EB313ED00A6FA36 /* Project object */;
+}
