@@ -1,24 +1,693 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="13122.16" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
     <dependencies>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="13104.12"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
         <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <scenes>
+        <!--Match View Controller-->
+        <scene sceneID="3hG-lu-aP5">
+            <objects>
+                <viewController storyboardIdentifier="MatchViewController" useStoryboardIdentifierAsRestorationIdentifier="YES" id="azM-FQ-hf5" customClass="MatchViewController" customModule="Math_for_kids" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="wr0-xF-Irg" customClass="MatchViewControlelr">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="e34-Ph-Vxk">
+                                <rect key="frame" x="0.0" y="-12" width="393" height="161"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Math is Fun!" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Ilv-ac-wvq">
+                                        <rect key="frame" x="92" y="91" width="208" height="46"/>
+                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="38"/>
+                                        <color key="textColor" red="0.86666666670000003" green="0.3803921569" blue="0.25098039220000001" alpha="1" colorSpace="custom" customColorSpace="calibratedRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="CuD-nt-arj">
+                                        <rect key="frame" x="8" y="87" width="45" height="55"/>
+                                        <color key="tintColor" red="0.86666666670000003" green="0.3803921569" blue="0.25098039220000001" alpha="1" colorSpace="custom" customColorSpace="calibratedRGB"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="&lt;">
+                                            <fontDescription key="titleFontDescription" style="UICTFontTextStyleTitle0"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="backPressed:" destination="azM-FQ-hf5" eventType="touchUpInside" id="Yii-V1-o0F"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                                <color key="backgroundColor" red="0.98431372549999996" green="0.85490196080000003" blue="0.69411764710000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="trailing" secondItem="Ilv-ac-wvq" secondAttribute="trailing" constant="93" id="3g8-cT-BxT"/>
+                                    <constraint firstAttribute="trailing" secondItem="Ilv-ac-wvq" secondAttribute="trailing" constant="93" id="72T-z6-Tw0"/>
+                                    <constraint firstAttribute="bottom" secondItem="CuD-nt-arj" secondAttribute="bottom" constant="19" id="JaX-Ap-ncQ"/>
+                                    <constraint firstAttribute="bottom" secondItem="Ilv-ac-wvq" secondAttribute="bottom" constant="24" id="MHX-mG-oh9"/>
+                                    <constraint firstItem="CuD-nt-arj" firstAttribute="leading" secondItem="e34-Ph-Vxk" secondAttribute="leading" constant="8" id="PDS-eD-de8"/>
+                                    <constraint firstItem="Ilv-ac-wvq" firstAttribute="leading" secondItem="e34-Ph-Vxk" secondAttribute="leading" constant="92" id="ZaC-K2-8ea"/>
+                                    <constraint firstItem="CuD-nt-arj" firstAttribute="top" secondItem="e34-Ph-Vxk" secondAttribute="top" constant="87" id="dxW-K8-etA"/>
+                                    <constraint firstItem="Ilv-ac-wvq" firstAttribute="top" secondItem="e34-Ph-Vxk" secondAttribute="top" constant="91" id="kUZ-NJ-t4z"/>
+                                    <constraint firstItem="Ilv-ac-wvq" firstAttribute="top" secondItem="e34-Ph-Vxk" secondAttribute="top" constant="91" id="nOy-RQ-FAb"/>
+                                    <constraint firstAttribute="bottom" secondItem="Ilv-ac-wvq" secondAttribute="bottom" constant="24" id="rMc-dP-5KB"/>
+                                    <constraint firstItem="Ilv-ac-wvq" firstAttribute="leading" secondItem="e34-Ph-Vxk" secondAttribute="leading" constant="92" id="v03-j1-RJI"/>
+                                    <constraint firstItem="Ilv-ac-wvq" firstAttribute="leading" secondItem="CuD-nt-arj" secondAttribute="trailing" constant="39" id="x3X-1W-svL"/>
+                                </constraints>
+                            </view>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Match shape with " textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" highlighted="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="6tK-yF-Nv5">
+                                <rect key="frame" x="84" y="229" width="247" height="36"/>
+                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="30"/>
+                                <color key="textColor" red="0.86666666670000003" green="0.3803921569" blue="0.25098039220000001" alpha="1" colorSpace="custom" customColorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="its name" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="FBl-Tn-bUb">
+                                <rect key="frame" x="149.66666666666666" y="273" width="115.99999999999997" height="36"/>
+                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="30"/>
+                                <color key="textColor" red="0.86666666670000003" green="0.3803921569" blue="0.25098039220000001" alpha="1" colorSpace="custom" customColorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="rectangle" translatesAutoresizingMaskIntoConstraints="NO" id="r8Z-3J-1VV">
+                                <rect key="frame" x="16" y="358" width="127" height="100"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="start" translatesAutoresizingMaskIntoConstraints="NO" id="l4Q-dV-Abn">
+                                <rect key="frame" x="16" y="477" width="127" height="100"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="triangle" translatesAutoresizingMaskIntoConstraints="NO" id="Bat-xq-6Sc">
+                                <rect key="frame" x="16" y="599" width="127" height="100"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="round" translatesAutoresizingMaskIntoConstraints="NO" id="qef-8o-9kl">
+                                <rect key="frame" x="16" y="713" width="127" height="100"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="qam-Bs-QE9">
+                                <rect key="frame" x="256" y="386" width="112" height="45"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Triangle">
+                                    <fontDescription key="titleFontDescription" style="UICTFontTextStyleHeadline"/>
+                                    <color key="baseForegroundColor" red="0.1058823529" green="0.65490196079999996" blue="0.65098039220000004" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    <color key="baseBackgroundColor" red="0.62745098040000002" green="0.90588235289999997" blue="0.8980392157" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                </buttonConfiguration>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="6tp-78-RNY">
+                                <rect key="frame" x="256" y="505" width="112" height="45"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Circle">
+                                    <fontDescription key="titleFontDescription" style="UICTFontTextStyleHeadline"/>
+                                    <color key="baseForegroundColor" red="0.74509803919999995" green="0.24313725489999999" blue="0.32549019610000002" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    <color key="baseBackgroundColor" red="1" green="0.68235294120000001" blue="0.73725490199999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                </buttonConfiguration>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="wXY-40-0Dh">
+                                <rect key="frame" x="256" y="627" width="112" height="45"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Star">
+                                    <fontDescription key="titleFontDescription" style="UICTFontTextStyleHeadline"/>
+                                    <color key="baseForegroundColor" red="1" green="0.84313725490000002" blue="0.42745098040000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    <color key="baseBackgroundColor" red="0.98431372549999996" green="0.90588235289999997" blue="0.77647058820000003" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                </buttonConfiguration>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="JCU-Cd-Z1s">
+                                <rect key="frame" x="256" y="741" width="112" height="45"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Rectangle">
+                                    <fontDescription key="titleFontDescription" style="UICTFontTextStyleHeadline"/>
+                                    <color key="baseForegroundColor" red="0.094117647060000004" green="0.71764705880000002" blue="0.29411764709999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    <color key="baseBackgroundColor" red="0.70588235290000001" green="0.97254901959999995" blue="0.7843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                </buttonConfiguration>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="nWk-4X-Rez"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="e34-Ph-Vxk" firstAttribute="top" secondItem="wr0-xF-Irg" secondAttribute="top" constant="-8" id="0A3-hV-0et"/>
+                            <constraint firstItem="FBl-Tn-bUb" firstAttribute="top" secondItem="6tK-yF-Nv5" secondAttribute="bottom" constant="8" id="DPu-6U-oC8"/>
+                            <constraint firstItem="e34-Ph-Vxk" firstAttribute="top" secondItem="wr0-xF-Irg" secondAttribute="top" constant="-12" id="F9I-zF-SaN"/>
+                            <constraint firstItem="6tK-yF-Nv5" firstAttribute="top" secondItem="e34-Ph-Vxk" secondAttribute="bottom" constant="84" id="Ni3-DK-J2l"/>
+                            <constraint firstItem="6tK-yF-Nv5" firstAttribute="centerX" secondItem="FBl-Tn-bUb" secondAttribute="centerX" id="aJ2-oQ-hxo"/>
+                            <constraint firstItem="e34-Ph-Vxk" firstAttribute="trailing" secondItem="nWk-4X-Rez" secondAttribute="trailing" id="do5-a8-yBv"/>
+                            <constraint firstItem="6tK-yF-Nv5" firstAttribute="top" secondItem="e34-Ph-Vxk" secondAttribute="bottom" constant="80" id="eNH-7Y-qwn"/>
+                            <constraint firstItem="e34-Ph-Vxk" firstAttribute="centerX" secondItem="wr0-xF-Irg" secondAttribute="centerX" id="plJ-Px-e77"/>
+                            <constraint firstItem="e34-Ph-Vxk" firstAttribute="leading" secondItem="nWk-4X-Rez" secondAttribute="leading" id="tjd-x4-3Ac"/>
+                            <constraint firstItem="6tK-yF-Nv5" firstAttribute="leading" secondItem="nWk-4X-Rez" secondAttribute="leading" constant="84" id="ylh-Le-5iF"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="circleButton" destination="6tp-78-RNY" id="aqX-HH-9Jp"/>
+                        <outlet property="rectangleButton" destination="JCU-Cd-Z1s" id="X4q-lX-0RV"/>
+                        <outlet property="startButton" destination="wXY-40-0Dh" id="TZy-gH-Ia0"/>
+                        <outlet property="triangleButton" destination="qam-Bs-QE9" id="MKv-BO-y2c"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="8iE-N9-R6k" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1707.6335877862596" y="-2.1126760563380285"/>
+        </scene>
+        <!--Pattern View Controller-->
+        <scene sceneID="d5n-9C-eZL">
+            <objects>
+                <viewController storyboardIdentifier="PatternViewController" id="7qb-AI-5PN" customClass="PatternViewController" customModule="Math_for_kids" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Kfr-Z3-p1c">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="88q-Ng-q8I">
+                                <rect key="frame" x="0.0" y="-6" width="393" height="160.66666666666666"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Math is Fun!" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="qXR-zC-SYF">
+                                        <rect key="frame" x="92" y="91" width="208" height="45.666666666666657"/>
+                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="38"/>
+                                        <color key="textColor" red="0.86666666670000003" green="0.3803921569" blue="0.25098039220000001" alpha="1" colorSpace="custom" customColorSpace="calibratedRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="CXX-Lw-QWb">
+                                        <rect key="frame" x="0.0" y="86" width="64" height="54.666666666666657"/>
+                                        <color key="tintColor" red="0.93333333330000001" green="0.5450980392" blue="0.37647058820000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="&lt;">
+                                            <fontDescription key="titleFontDescription" style="UICTFontTextStyleTitle0"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="backPressed:" destination="7qb-AI-5PN" eventType="touchUpInside" id="XD8-hZ-0ct"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                                <color key="backgroundColor" red="0.98431372549999996" green="0.85490196080000003" blue="0.69411764710000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <constraints>
+                                    <constraint firstItem="CXX-Lw-QWb" firstAttribute="leading" secondItem="88q-Ng-q8I" secondAttribute="leading" constant="19" id="6Wl-Rp-may"/>
+                                    <constraint firstItem="qXR-zC-SYF" firstAttribute="top" secondItem="88q-Ng-q8I" secondAttribute="top" constant="91" id="6ms-ro-ZdO"/>
+                                    <constraint firstAttribute="trailing" secondItem="qXR-zC-SYF" secondAttribute="trailing" constant="93" id="FdR-12-uWk"/>
+                                    <constraint firstItem="CXX-Lw-QWb" firstAttribute="leading" secondItem="88q-Ng-q8I" secondAttribute="leading" id="LXt-Z9-olp"/>
+                                    <constraint firstAttribute="bottom" secondItem="qXR-zC-SYF" secondAttribute="bottom" constant="24" id="N5M-11-wJr"/>
+                                    <constraint firstAttribute="bottom" secondItem="qXR-zC-SYF" secondAttribute="bottom" constant="24" id="SD9-tF-oxl"/>
+                                    <constraint firstItem="qXR-zC-SYF" firstAttribute="top" secondItem="88q-Ng-q8I" secondAttribute="top" constant="91" id="SpJ-rf-yhX"/>
+                                    <constraint firstItem="CXX-Lw-QWb" firstAttribute="top" secondItem="88q-Ng-q8I" secondAttribute="top" constant="89" id="UpA-y8-7v4"/>
+                                    <constraint firstAttribute="bottom" secondItem="CXX-Lw-QWb" secondAttribute="bottom" constant="20" symbolic="YES" id="YlW-WG-4xJ"/>
+                                    <constraint firstItem="CXX-Lw-QWb" firstAttribute="top" secondItem="88q-Ng-q8I" secondAttribute="top" constant="86" id="aeT-2y-Cdd"/>
+                                    <constraint firstItem="qXR-zC-SYF" firstAttribute="leading" secondItem="88q-Ng-q8I" secondAttribute="leading" constant="92" id="bjU-cs-TPg"/>
+                                    <constraint firstItem="qXR-zC-SYF" firstAttribute="leading" secondItem="88q-Ng-q8I" secondAttribute="leading" constant="92" id="iti-H0-fyC"/>
+                                    <constraint firstItem="CXX-Lw-QWb" firstAttribute="leading" secondItem="88q-Ng-q8I" secondAttribute="leading" id="kY6-wr-tjF"/>
+                                    <constraint firstAttribute="bottom" secondItem="qXR-zC-SYF" secondAttribute="bottom" constant="24" id="lXO-oJ-xiA"/>
+                                    <constraint firstAttribute="trailing" secondItem="qXR-zC-SYF" secondAttribute="trailing" constant="93" id="rQM-RR-lsj"/>
+                                    <constraint firstItem="qXR-zC-SYF" firstAttribute="leading" secondItem="88q-Ng-q8I" secondAttribute="leading" constant="92" id="tYb-FQ-9gv"/>
+                                    <constraint firstAttribute="trailing" secondItem="qXR-zC-SYF" secondAttribute="trailing" constant="93" id="x0x-4N-JU7"/>
+                                    <constraint firstItem="qXR-zC-SYF" firstAttribute="top" secondItem="88q-Ng-q8I" secondAttribute="top" constant="91" id="xkF-HK-wmi"/>
+                                    <constraint firstItem="qXR-zC-SYF" firstAttribute="leading" secondItem="CXX-Lw-QWb" secondAttribute="trailing" constant="28" id="zoF-Ob-AaO"/>
+                                </constraints>
+                            </view>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Memory" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="eV7-dq-8Bi">
+                                <rect key="frame" x="131" y="251" width="131" height="42"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="35"/>
+                                <color key="textColor" red="0.86666666670000003" green="0.3803921569" blue="0.25098039220000001" alpha="1" colorSpace="custom" customColorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="u8S-Hq-Kcn">
+                                <rect key="frame" x="16" y="337" width="85" height="85"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="tintColor" red="0.98431372549999996" green="0.85490196080000003" blue="0.69411764710000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled"/>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="2MK-mF-3f6">
+                                <rect key="frame" x="109" y="337" width="85" height="85"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="tintColor" red="0.98431372549999996" green="0.85490196080000003" blue="0.69411764710000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled"/>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="K9d-GB-dY3">
+                                <rect key="frame" x="202" y="337" width="85" height="85"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="tintColor" red="0.98431372549999996" green="0.85490196080000003" blue="0.69411764710000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled"/>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="MMC-Mj-AGT">
+                                <rect key="frame" x="295" y="336" width="85" height="85"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="tintColor" red="0.98431372549999996" green="0.85490196080000003" blue="0.69411764710000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled"/>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="rhC-1H-jgR">
+                                <rect key="frame" x="16" y="455" width="85" height="85"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="tintColor" red="0.98431372549999996" green="0.85490196080000003" blue="0.69411764710000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled"/>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="8Ac-f2-saK">
+                                <rect key="frame" x="109" y="455" width="85" height="85"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="tintColor" red="0.98431372549999996" green="0.85490196080000003" blue="0.69411764710000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled"/>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="IyG-UI-v2a">
+                                <rect key="frame" x="202" y="455" width="85" height="85"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="tintColor" red="0.98431372549999996" green="0.85490196080000003" blue="0.69411764710000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled"/>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="1cv-HF-ryg">
+                                <rect key="frame" x="295" y="455" width="85" height="85"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="tintColor" red="0.98431372549999996" green="0.85490196080000003" blue="0.69411764710000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled"/>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="jHK-Bq-jBc">
+                                <rect key="frame" x="16" y="576" width="85" height="85"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="tintColor" red="0.98431372549999996" green="0.85490196080000003" blue="0.69411764710000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled"/>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="yqH-Di-0Hh">
+                                <rect key="frame" x="109" y="576" width="85" height="85"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="tintColor" red="0.98431372549999996" green="0.85490196080000003" blue="0.69411764710000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled"/>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="DAd-ii-yH3">
+                                <rect key="frame" x="202" y="576" width="85" height="85"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="tintColor" red="0.98431372549999996" green="0.85490196080000003" blue="0.69411764710000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled"/>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="GFB-d2-QyE">
+                                <rect key="frame" x="295" y="576" width="85" height="85"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="tintColor" red="0.98431372549999996" green="0.85490196080000003" blue="0.69411764710000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled"/>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="GfU-Zw-mW0">
+                                <rect key="frame" x="16" y="688" width="85" height="85"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="tintColor" red="0.98431372549999996" green="0.85490196080000003" blue="0.69411764710000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled"/>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="0NG-gX-FAC">
+                                <rect key="frame" x="109" y="688" width="85" height="85"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="tintColor" red="0.98431372549999996" green="0.85490196080000003" blue="0.69411764710000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled"/>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="qF4-2D-Kvp">
+                                <rect key="frame" x="202" y="688" width="85" height="85"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="tintColor" red="0.98431372549999996" green="0.85490196080000003" blue="0.69411764710000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled"/>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="kWk-fX-ehL">
+                                <rect key="frame" x="295" y="688" width="85" height="85"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="tintColor" red="0.98431372549999996" green="0.85490196080000003" blue="0.69411764710000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled"/>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="PpG-aL-eN7"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="88q-Ng-q8I" firstAttribute="top" secondItem="Kfr-Z3-p1c" secondAttribute="top" constant="-6" id="SdH-Xk-oOI"/>
+                            <constraint firstItem="88q-Ng-q8I" firstAttribute="leading" secondItem="PpG-aL-eN7" secondAttribute="leading" id="fgt-8Y-ejA"/>
+                            <constraint firstItem="88q-Ng-q8I" firstAttribute="trailing" secondItem="PpG-aL-eN7" secondAttribute="trailing" id="viv-qn-NhN"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="cartButton" destination="u8S-Hq-Kcn" id="wLZ-r8-RRa"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="NB4-jE-sid" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2478.6259541984732" y="-2.1126760563380285"/>
+        </scene>
+        <!--Settings View Controller-->
+        <scene sceneID="UEo-Np-CCP">
+            <objects>
+                <viewController storyboardIdentifier="SettingsViewController" id="fnt-sH-fJR" customClass="SettingsViewController" customModule="Math_for_kids" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="J0W-Eq-ugB">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="kQl-qX-Wo7">
+                                <rect key="frame" x="0.0" y="0.0" width="393" height="161"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Math is Fun!" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="QgX-Lq-09Z">
+                                        <rect key="frame" x="92" y="91" width="208" height="46"/>
+                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="38"/>
+                                        <color key="textColor" red="0.86666666670000003" green="0.3803921569" blue="0.25098039220000001" alpha="1" colorSpace="custom" customColorSpace="calibratedRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="qGN-gU-h4I">
+                                        <rect key="frame" x="8" y="87" width="62" height="54.666666666666657"/>
+                                        <color key="tintColor" red="0.93333333330000001" green="0.5450980392" blue="0.37647058820000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="&lt;">
+                                            <fontDescription key="titleFontDescription" style="UICTFontTextStyleTitle0"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="backPressed:" destination="fnt-sH-fJR" eventType="touchUpInside" id="gs1-cY-7Bh"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                                <color key="backgroundColor" red="0.98431372549999996" green="0.85490196080000003" blue="0.69411764710000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <constraints>
+                                    <constraint firstItem="qGN-gU-h4I" firstAttribute="leading" secondItem="kQl-qX-Wo7" secondAttribute="leading" constant="8" id="0UI-tG-enP"/>
+                                    <constraint firstAttribute="bottom" secondItem="QgX-Lq-09Z" secondAttribute="bottom" constant="24" id="0Wd-Ck-f64"/>
+                                    <constraint firstItem="QgX-Lq-09Z" firstAttribute="leading" secondItem="kQl-qX-Wo7" secondAttribute="leading" constant="92" id="Gso-z6-dhJ"/>
+                                    <constraint firstAttribute="trailing" secondItem="QgX-Lq-09Z" secondAttribute="trailing" constant="93" id="H8n-m4-Hfx"/>
+                                    <constraint firstItem="QgX-Lq-09Z" firstAttribute="top" secondItem="kQl-qX-Wo7" secondAttribute="top" constant="91" id="Tcc-I4-CDM"/>
+                                    <constraint firstAttribute="bottom" secondItem="qGN-gU-h4I" secondAttribute="bottom" constant="19.329999999999998" id="Vx7-LI-hyi"/>
+                                    <constraint firstAttribute="trailing" secondItem="QgX-Lq-09Z" secondAttribute="trailing" constant="93" id="X2V-HQ-7l8"/>
+                                    <constraint firstItem="QgX-Lq-09Z" firstAttribute="leading" secondItem="kQl-qX-Wo7" secondAttribute="leading" constant="92" id="deE-0c-7Qv"/>
+                                    <constraint firstItem="QgX-Lq-09Z" firstAttribute="top" secondItem="kQl-qX-Wo7" secondAttribute="top" constant="91" id="fxo-ce-oBr"/>
+                                    <constraint firstItem="QgX-Lq-09Z" firstAttribute="leading" secondItem="qGN-gU-h4I" secondAttribute="trailing" constant="22" id="ik0-0y-6ZN"/>
+                                    <constraint firstItem="qGN-gU-h4I" firstAttribute="top" secondItem="kQl-qX-Wo7" secondAttribute="top" constant="87" id="jTN-ti-nw8"/>
+                                    <constraint firstItem="QgX-Lq-09Z" firstAttribute="leading" secondItem="kQl-qX-Wo7" secondAttribute="leading" constant="92" id="lnK-i4-yWm"/>
+                                    <constraint firstAttribute="bottom" secondItem="QgX-Lq-09Z" secondAttribute="bottom" constant="24" id="rWI-3R-AcZ"/>
+                                    <constraint firstAttribute="trailing" secondItem="QgX-Lq-09Z" secondAttribute="trailing" constant="93" id="sEE-A2-58d"/>
+                                    <constraint firstItem="QgX-Lq-09Z" firstAttribute="top" secondItem="kQl-qX-Wo7" secondAttribute="top" constant="91" id="v0F-Ru-1eq"/>
+                                    <constraint firstAttribute="bottom" secondItem="QgX-Lq-09Z" secondAttribute="bottom" constant="24" id="xQU-TY-d51"/>
+                                </constraints>
+                            </view>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Select Language" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="4Nk-fp-epE">
+                                <rect key="frame" x="69" y="253" width="272" height="43"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="36"/>
+                                <color key="textColor" red="0.86666666670000003" green="0.3803921569" blue="0.25098039220000001" alpha="1" colorSpace="custom" customColorSpace="calibratedRGB"/>
+                                <color key="highlightedColor" red="0.86666666670000003" green="0.3803921569" blue="0.25098039220000001" alpha="1" colorSpace="custom" customColorSpace="calibratedRGB"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="BPd-wV-7gA">
+                                <rect key="frame" x="47" y="355" width="140" height="160"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="English">
+                                    <fontDescription key="titleFontDescription" style="UICTFontTextStyleTitle2"/>
+                                    <color key="baseForegroundColor" red="0.094117647060000004" green="0.71764705880000002" blue="0.29411764709999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    <color key="baseBackgroundColor" red="0.70588235290000001" green="0.97254901959999995" blue="0.7843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                </buttonConfiguration>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="LOX-AK-9V2">
+                                <rect key="frame" x="227" y="355" width="140" height="160"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Kazakh">
+                                    <fontDescription key="titleFontDescription" style="UICTFontTextStyleTitle2"/>
+                                    <color key="baseForegroundColor" red="0.1058823529" green="0.65490196079999996" blue="0.65098039220000004" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    <color key="baseBackgroundColor" red="0.62745098040000002" green="0.90588235289999997" blue="0.8980392157" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                </buttonConfiguration>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="GHO-pZ-UVP">
+                                <rect key="frame" x="47" y="568" width="140" height="160"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Russian">
+                                    <fontDescription key="titleFontDescription" style="UICTFontTextStyleTitle2"/>
+                                    <color key="baseForegroundColor" red="0.74509803919999995" green="0.24313725489999999" blue="0.32549019610000002" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    <color key="baseBackgroundColor" red="1" green="0.68235294120000001" blue="0.73725490199999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                </buttonConfiguration>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="B5N-u8-fEE">
+                                <rect key="frame" x="227" y="568" width="140" height="160"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Turkish">
+                                    <fontDescription key="titleFontDescription" style="UICTFontTextStyleTitle2"/>
+                                    <color key="baseForegroundColor" red="1" green="0.84313725490000002" blue="0.42745098040000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    <color key="baseBackgroundColor" red="0.98431372549999996" green="0.90588235289999997" blue="0.77647058820000003" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                </buttonConfiguration>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="FnV-Gz-WVK"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="kQl-qX-Wo7" firstAttribute="top" secondItem="J0W-Eq-ugB" secondAttribute="top" id="FCb-fp-dY2"/>
+                            <constraint firstItem="kQl-qX-Wo7" firstAttribute="trailing" secondItem="FnV-Gz-WVK" secondAttribute="trailing" id="f5s-Nc-Rbp"/>
+                            <constraint firstItem="kQl-qX-Wo7" firstAttribute="leading" secondItem="FnV-Gz-WVK" secondAttribute="leading" id="tOz-SM-MUG"/>
+                        </constraints>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="ayN-15-pip" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3262" y="-2"/>
+        </scene>
+        <!--Item-->
+        <scene sceneID="xQv-Jc-wFo">
+            <objects>
+                <viewController storyboardIdentifier="CountViewController" useStoryboardIdentifierAsRestorationIdentifier="YES" id="CYe-W0-Gao" customClass="CountViewController" customModule="Math_for_kids" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="CE1-Mz-or9">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="1SD-HH-qZT">
+                                <rect key="frame" x="0.0" y="-15" width="393" height="161"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Math is Fun!" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="7cg-oN-mKh">
+                                        <rect key="frame" x="92" y="91" width="208" height="46"/>
+                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="38"/>
+                                        <color key="textColor" red="0.86666666670000003" green="0.3803921569" blue="0.25098039220000001" alpha="1" colorSpace="custom" customColorSpace="calibratedRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="FFw-3y-Qgf">
+                                        <rect key="frame" x="12" y="87" width="45" height="55"/>
+                                        <color key="tintColor" red="0.86666666670000003" green="0.3803921569" blue="0.25098039220000001" alpha="1" colorSpace="custom" customColorSpace="calibratedRGB"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="&lt;">
+                                            <fontDescription key="titleFontDescription" style="UICTFontTextStyleTitle0"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="backPressed:" destination="CYe-W0-Gao" eventType="touchUpInside" id="EPt-TN-QrF"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                                <color key="backgroundColor" red="0.98431372549999996" green="0.85490196080000003" blue="0.69411764710000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <constraints>
+                                    <constraint firstItem="FFw-3y-Qgf" firstAttribute="top" secondItem="1SD-HH-qZT" secondAttribute="top" constant="87" id="0eh-4G-VJS"/>
+                                    <constraint firstItem="7cg-oN-mKh" firstAttribute="top" secondItem="1SD-HH-qZT" secondAttribute="top" constant="91" id="91n-ZR-5gS"/>
+                                    <constraint firstAttribute="bottom" secondItem="7cg-oN-mKh" secondAttribute="bottom" constant="24" id="T2b-cu-HSd"/>
+                                    <constraint firstItem="7cg-oN-mKh" firstAttribute="leading" secondItem="FFw-3y-Qgf" secondAttribute="trailing" constant="35" id="VRk-33-Mk8"/>
+                                    <constraint firstAttribute="trailing" secondItem="7cg-oN-mKh" secondAttribute="trailing" constant="93" id="bLB-6s-Iau"/>
+                                    <constraint firstAttribute="bottom" secondItem="7cg-oN-mKh" secondAttribute="bottom" constant="24" id="jZA-bl-FSY"/>
+                                    <constraint firstAttribute="bottom" secondItem="FFw-3y-Qgf" secondAttribute="bottom" constant="19" id="pog-26-Q4I"/>
+                                    <constraint firstItem="7cg-oN-mKh" firstAttribute="leading" secondItem="1SD-HH-qZT" secondAttribute="leading" constant="92" id="rQd-ew-Ked"/>
+                                    <constraint firstItem="FFw-3y-Qgf" firstAttribute="leading" secondItem="1SD-HH-qZT" secondAttribute="leading" constant="12" id="ydA-Hg-5xS"/>
+                                </constraints>
+                            </view>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="zuB-Tp-1yO">
+                                <rect key="frame" x="0.0" y="289" width="393" height="233"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="233" id="cxI-u7-JaD"/>
+                                </constraints>
+                            </imageView>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="4lw-1g-R12">
+                                <rect key="frame" x="57" y="586" width="120" height="47.666666666666629"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="1">
+                                    <fontDescription key="titleFontDescription" style="UICTFontTextStyleTitle1"/>
+                                    <color key="baseForegroundColor" red="0.094117647060000004" green="0.71764705880000002" blue="0.29411764709999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    <color key="baseBackgroundColor" red="0.70588235290000001" green="0.97254901959999995" blue="0.7843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="onePressed:" destination="CYe-W0-Gao" eventType="touchUpInside" id="4Fc-II-LHq"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gQP-Nr-isa">
+                                <rect key="frame" x="223" y="586" width="120" height="50"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="2">
+                                    <fontDescription key="titleFontDescription" style="UICTFontTextStyleTitle1"/>
+                                    <color key="baseForegroundColor" red="0.1058823529" green="0.65490196079999996" blue="0.65098039220000004" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    <color key="baseBackgroundColor" red="0.62745098040000002" green="0.90588235289999997" blue="0.8980392157" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="twoPressed:" destination="CYe-W0-Gao" eventType="touchUpInside" id="Y9h-hM-EhH"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" verticalHuggingPriority="249" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="i7e-6P-0qf">
+                                <rect key="frame" x="57" y="680.33333333333337" width="120" height="47.666666666666629"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="3">
+                                    <fontDescription key="titleFontDescription" style="UICTFontTextStyleTitle1"/>
+                                    <color key="baseForegroundColor" red="0.74509803919999995" green="0.24313725489999999" blue="0.32549019610000002" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    <color key="baseBackgroundColor" red="1" green="0.68235294120000001" blue="0.73725490199999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="threePressed:" destination="CYe-W0-Gao" eventType="touchUpInside" id="l6L-1R-hDh"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="02q-10-Be4">
+                                <rect key="frame" x="223" y="674" width="120" height="50"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="4">
+                                    <fontDescription key="titleFontDescription" style="UICTFontTextStyleTitle1"/>
+                                    <color key="baseForegroundColor" red="1" green="0.84313725490000002" blue="0.42745098040000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    <color key="baseBackgroundColor" red="0.98431372549999996" green="0.90588235289999997" blue="0.77647058820000003" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="fourPressed:" destination="CYe-W0-Gao" eventType="touchUpInside" id="3l8-qA-3C6"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="4gi-Ns-mT4"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="zuB-Tp-1yO" firstAttribute="leading" secondItem="4gi-Ns-mT4" secondAttribute="leading" id="6PW-Q2-xsL"/>
+                            <constraint firstItem="zuB-Tp-1yO" firstAttribute="top" secondItem="CE1-Mz-or9" secondAttribute="top" constant="289" id="BGT-wj-et5"/>
+                            <constraint firstItem="1SD-HH-qZT" firstAttribute="trailing" secondItem="4gi-Ns-mT4" secondAttribute="trailing" id="BmQ-70-QOO"/>
+                            <constraint firstItem="zuB-Tp-1yO" firstAttribute="top" secondItem="1SD-HH-qZT" secondAttribute="bottom" constant="143" id="EAO-E9-eUz"/>
+                            <constraint firstItem="zuB-Tp-1yO" firstAttribute="trailing" secondItem="4gi-Ns-mT4" secondAttribute="trailing" id="Ulv-rA-2bF"/>
+                            <constraint firstItem="1SD-HH-qZT" firstAttribute="leading" secondItem="4gi-Ns-mT4" secondAttribute="leading" id="Vxw-sJ-b22"/>
+                            <constraint firstItem="zuB-Tp-1yO" firstAttribute="leading" secondItem="1SD-HH-qZT" secondAttribute="leading" id="d4o-IQ-KRZ"/>
+                            <constraint firstItem="1SD-HH-qZT" firstAttribute="top" secondItem="CE1-Mz-or9" secondAttribute="top" constant="-15" id="hXs-vv-SpD"/>
+                        </constraints>
+                    </view>
+                    <tabBarItem key="tabBarItem" title="Item" id="pus-XL-3Qp"/>
+                    <connections>
+                        <outlet property="fourButton" destination="02q-10-Be4" id="aNg-yX-teX"/>
+                        <outlet property="imageView" destination="zuB-Tp-1yO" id="Db6-RR-PAX"/>
+                        <outlet property="oneButton" destination="4lw-1g-R12" id="kO6-So-OCg"/>
+                        <outlet property="threeButton" destination="i7e-6P-0qf" id="feo-1x-f4H"/>
+                        <outlet property="twoButton" destination="gQP-Nr-isa" id="gbp-hk-fta"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="d9S-bz-hB3" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="228.24427480916029" y="-2.1126760563380285"/>
+        </scene>
         <!--View Controller-->
         <scene sceneID="tne-QT-ifu">
             <objects>
-                <viewController id="BYZ-38-t0r" customClass="ViewController" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="Math_for_kids" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
-                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
-                        <color key="backgroundColor" xcode11CocoaTouchSystemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="QKX-3D-zZx">
+                                <rect key="frame" x="0.0" y="-11" width="393" height="161"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Math is Fun!" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="9YI-4v-lHF">
+                                        <rect key="frame" x="92" y="91" width="208" height="46"/>
+                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="38"/>
+                                        <color key="textColor" red="0.86666666670000003" green="0.3803921569" blue="0.25098039220000001" alpha="1" colorSpace="custom" customColorSpace="calibratedRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                                <color key="backgroundColor" red="0.98431372549999996" green="0.85490196080000003" blue="0.69411764710000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="trailing" secondItem="9YI-4v-lHF" secondAttribute="trailing" constant="93" id="Q0c-Bd-67b"/>
+                                    <constraint firstItem="9YI-4v-lHF" firstAttribute="leading" secondItem="QKX-3D-zZx" secondAttribute="leading" constant="92" id="gce-kR-MUT"/>
+                                    <constraint firstItem="9YI-4v-lHF" firstAttribute="top" secondItem="QKX-3D-zZx" secondAttribute="top" constant="91" id="uId-RF-NBh"/>
+                                    <constraint firstAttribute="bottom" secondItem="9YI-4v-lHF" secondAttribute="bottom" constant="24" id="vLF-er-bgc"/>
+                                </constraints>
+                            </view>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Modes" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="2fr-2P-DNd">
+                                <rect key="frame" x="130" y="244" width="111" height="42"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="35"/>
+                                <color key="textColor" red="0.93333333330000001" green="0.5450980392" blue="0.37647058820000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="xCm-NI-OvF">
+                                <rect key="frame" x="36" y="346" width="140" height="160"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Count">
+                                    <fontDescription key="titleFontDescription" style="UICTFontTextStyleTitle1"/>
+                                    <color key="baseForegroundColor" red="0.094117647060000004" green="0.71764705880000002" blue="0.29411764709999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    <color key="baseBackgroundColor" red="0.70588235290000001" green="0.97254901959999995" blue="0.7843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="countPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="iJi-PY-ahv"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="rvw-6a-kgX">
+                                <rect key="frame" x="215" y="346" width="140" height="160"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Match">
+                                    <fontDescription key="titleFontDescription" style="UICTFontTextStyleTitle1"/>
+                                    <color key="baseForegroundColor" red="0.1058823529" green="0.65490196079999996" blue="0.65098039220000004" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    <color key="baseBackgroundColor" red="0.62745098040000002" green="0.90588235289999997" blue="0.8980392157" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="matchPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="wS7-FI-OdS"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="GBB-PT-aP4">
+                                <rect key="frame" x="36" y="549" width="140" height="160"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Pattern">
+                                    <fontDescription key="titleFontDescription" style="UICTFontTextStyleTitle1"/>
+                                    <color key="baseForegroundColor" red="0.74509803919999995" green="0.24313725489999999" blue="0.32549019610000002" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    <color key="baseBackgroundColor" red="1" green="0.68235294120000001" blue="0.73725490199999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="patternPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="L5A-td-tla"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="qqt-bh-1hZ">
+                                <rect key="frame" x="215" y="549" width="140" height="160"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Settings">
+                                    <fontDescription key="titleFontDescription" style="UICTFontTextStyleTitle1"/>
+                                    <color key="baseForegroundColor" red="1" green="0.84313725490000002" blue="0.42745098040000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    <color key="baseBackgroundColor" red="0.98431372549999996" green="0.90588235289999997" blue="0.77647058820000003" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="settingsPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="3Id-mf-F5K"/>
+                                </connections>
+                            </button>
+                        </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="2fr-2P-DNd" secondAttribute="trailing" constant="152" id="DoX-ca-uWg"/>
+                            <constraint firstItem="QKX-3D-zZx" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="PFV-Yy-mti"/>
+                            <constraint firstItem="QKX-3D-zZx" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" constant="-11" id="UkY-v6-z2W"/>
+                            <constraint firstItem="QKX-3D-zZx" firstAttribute="trailing" secondItem="6Tk-OE-BBY" secondAttribute="trailing" id="WZ8-ta-reL"/>
+                            <constraint firstItem="2fr-2P-DNd" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="130" id="lhl-oK-OmU"/>
+                            <constraint firstItem="2fr-2P-DNd" firstAttribute="top" secondItem="QKX-3D-zZx" secondAttribute="bottom" constant="94" id="wDg-XW-THw"/>
+                        </constraints>
                     </view>
+                    <connections>
+                        <outlet property="countButton" destination="xCm-NI-OvF" id="Chv-JF-B7g"/>
+                        <outlet property="matchButton" destination="rvw-6a-kgX" id="Cuz-o9-bMb"/>
+                        <outlet property="patternButton" destination="GBB-PT-aP4" id="mwY-WV-ipB"/>
+                        <outlet property="settingsButton" destination="qqt-bh-1hZ" id="up2-fB-ZWV"/>
+                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
             </objects>
+            <point key="canvasLocation" x="991.60305343511448" y="-2.1126760563380285"/>
         </scene>
     </scenes>
+    <resources>
+        <image name="rectangle" width="272" height="185"/>
+        <image name="round" width="6000" height="6000"/>
+        <image name="start" width="2000" height="2000"/>
+        <image name="triangle" width="225" height="225"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
 </document>
